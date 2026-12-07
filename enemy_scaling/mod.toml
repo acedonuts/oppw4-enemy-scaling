@@ -1,0 +1,10 @@
+[mod]
+id = "enemy_scaling"
+name = "Enemy Scaling: one enemy level for every stage, optional powered-up officers"
+creator = "acedonuts"
+
+[uses]
+plugins = ["oppw4_modkit"]
+
+[entry]
+lua = "mod.lua"

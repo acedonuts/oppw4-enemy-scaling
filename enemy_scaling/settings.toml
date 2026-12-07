@@ -1,0 +1,29 @@
+# Enemy Scaling settings
+
+# Enable/disable enemy level scaling
+# default true
+level_scaling = true
+
+# Enemy level
+# 1 to 30, default 20
+level = 20
+
+# Do not lower stages that are normally above your enemy level
+# default true
+keep_higher = true
+
+# Change the enemy levels on Special Training
+# default false
+special_training = false
+
+# Enable/disable hyper enemy officers
+# default true
+hyper_officers = true
+
+# Hyper enemy officer strength
+# 3 to 5, default 3
+hyper_level = 3
+
+# Change hyper state of officers on Special Training
+# default false
+special_training_hyper_officers = false
