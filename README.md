@@ -46,10 +46,11 @@ Base game/vanilla uses this mechanic to power up officers during a stage. If the
 #### Settings
 
 - `hyper_officers`: Enables/disables hyper officer changes
-  - Default: `on`
+  - Default: `true`
 - `hyper_level`: Strength of hyper officers, from 3 to 5. 3 is a small increase, 4 is a significant increase (purple aura), and 5 is the largest increase (red aura).
   - Default: `3`
 - `special_training_hyper_officers`: Include or exclude Special Training from the hyper officer changes.
+  - Default: `false`
 
 ## Launch options
 
